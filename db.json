@@ -1,0 +1,22 @@
+{
+  "games": [
+    {
+      title: "Darkest Dungeon",
+      img: "images/darkest.jpg",
+      alt: "Leper and party fighting eldritch horrors.",
+      genre: "Roguelike RPG",
+      desc: "A gothic turn-based descent into madness with brutal difficulty and near-infinite replayability.",
+      rating: "★★★★☆",
+      link: "https://www.darkestdungeon.com/"
+    },
+    {
+      "title": "Europa Universalis V",
+      "img": "images/EUV.jpg",
+      "alt": "Mascot posing with the globe.",
+      "genre": "Real-Time Strategy",
+      "desc": "A grand strategy journey though the 14th to 19th centuries. Control a nation and rise to greatness.",
+      rating: "★★★★☆",
+      "link": "https://www.paradoxinteractive.com/games/europa-universalis-v/about"
+    }
+  ]
+}
